@@ -244,7 +244,7 @@ local state = {
 	friendNotify = true,
 	earnLog = true,
 	compactMode = false,
-	lang = "TH",
+	lang = "EN",
 	-- v3.9
 	trail = false,
 	trailMax = 400,
